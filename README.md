@@ -1,6 +1,6 @@
 # Which exchanges accept transfers from KuCoin and MEXC
 
-As of December 27, 2026: an EU ban on transactions with KuCoin has applied since December 18, 2026, and Binance, Bybit, OKX, Bitget, Gate, Bitvavo and Kraken's EU company hold, refuse or freeze transfers from it. KuCoin told users covered by the ban to withdraw before January 7, 2027. Binance, KuCoin and bitFlyer do not take transfers from MEXC, nor do Coinbase and Binance.US from January 9, 2027, the day a US order takes effect.
+As of December 27, 2026: an EU ban on transactions with KuCoin has applied since December 18, 2026, and Binance, Bybit, OKX, Bitget, Gate, Bitvavo, Crypto.com and Kraken's EU company hold, restrict, refuse or freeze transfers from it. KuCoin told users covered by the ban to withdraw before January 7, 2027. Binance, KuCoin and bitFlyer do not take transfers from MEXC, nor do Coinbase and Binance.US from January 9, 2027, the day a US order takes effect.
 
 The same in nine languages, kept up to date: [https://cryptomarkets.cc/exchanges/transfers](https://cryptomarkets.cc/exchanges/transfers).
 
@@ -15,6 +15,7 @@ The same in nine languages, kept up to date: [https://cryptomarkets.cc/exchanges
 | Gate | not processed | not processed | all customers | 2026-12-19 | May differ by country. | [notice](https://www.gate.com/announcements/article/103399) |
 | Kraken | may be frozen | may be rejected | customers of its EU company | 2026-12-18 |  | [notice](https://support.kraken.com/articles/eu-transaction-ban) |
 | Bitvavo | not processed | not processed | all customers | 2026-12-18 | KuCoin EU is included. | [notice](https://support.bitvavo.com/hc/en-us/articles/54225864134289-EU-sanctions-on-KuCoin-transactions) |
+| Crypto.com | restricted | nothing said | all customers | 2026-12-19 |  | [status page](https://stspg.io/9p60smf4dxyl) |
 
 ## Transfers from and to MEXC
 
