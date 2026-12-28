@@ -69,6 +69,8 @@ Upbit, Bithumb and Coinone move nothing to or from platforms that are not regist
 
 For users outside the EU nothing changes, KuCoin says. The regulation leaves EU nationals and EU companies until January 7, 2027 to end their relationship with the exchange, and in its [press release](https://www.prnewswire.com/news-releases/kucoin-global-disagrees-with-eu-transaction-ban-and-will-seek-its-review-302970758.html) KuCoin tells them to withdraw before that day. After it a national authority in the EU can still allow a withdrawal, to a bank or a licensed crypto provider there, if it is asked in time.
 
+KuCoin EU, the separate company in Austria, has had trading and deposits [suspended since February 4, 2026](https://www.prnewswire.com/news-releases/kucoin-eu-takes-decisive-steps-to-strengthen-its-independence-and-reaffirms-its-commitment-to-europe-302971063.html); what is held there can be withdrawn, it says. Austria's regulator [forbade it to do business](https://www.fma.gv.at/en/announcement-fma-prohibits-kucoin-eu-exchange-gmbh-from-conducting-business-due-to-organisational-measures-to-be-implemented-regarding-the-observance-of-eu-sanctions-measures/) by an order of November 27, 2026, which it appeals.
+
 Single coins whose withdrawals or deposits KuCoin has closed right now: [https://cryptomarkets.cc/exchanges/withdrawals/kucoin](https://cryptomarkets.cc/exchanges/withdrawals/kucoin). A free message when one opens again: [https://cryptomarkets.cc/alerts/withdrawals](https://cryptomarkets.cc/alerts/withdrawals).
 
 ## Before you send
@@ -85,4 +87,4 @@ Single coins whose withdrawals or deposits KuCoin has closed right now: [https:/
 
 Written by hand from the exchanges' own notices. A rule is missing or has changed? Open an issue with a link to the notice.
 
-More open data: [exchanges blocked in South Korea](https://github.com/cryptomarkets-cc/korea-blocked-crypto-exchanges), [coins under a delisting warning](https://github.com/cryptomarkets-cc/exchange-delisting-warnings), [coins with closed withdrawals](https://github.com/cryptomarkets-cc/crypto-withdrawals-suspended), [new listings](https://github.com/cryptomarkets-cc/crypto-new-listings), [delistings](https://github.com/cryptomarkets-cc/crypto-delistings).
+More open data: [which exchange works in which country](https://github.com/cryptomarkets-cc/crypto-exchange-restricted-countries), [exchanges blocked in South Korea](https://github.com/cryptomarkets-cc/korea-blocked-crypto-exchanges), [coins under a delisting warning](https://github.com/cryptomarkets-cc/exchange-delisting-warnings), [coins with closed withdrawals](https://github.com/cryptomarkets-cc/crypto-withdrawals-suspended), [new listings](https://github.com/cryptomarkets-cc/crypto-new-listings), [delistings](https://github.com/cryptomarkets-cc/crypto-delistings).
