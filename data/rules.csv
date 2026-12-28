@@ -1,14 +1,29 @@
-exchange,other_exchange,deposit_from_it,sending_to_it,customers,since,note,source
-Binance,KuCoin,may be held for review,may be held for review,all customers,2026-12-18,"Until January 7, 2027 exceptions through its support.",https://www.binance.com/en/support/announcement/detail/bc7d0069ec434881806e3bdd7582063c
-Bybit,KuCoin,prohibited,prohibited,all customers,2026-12-18,,https://announcements.bybit.com/en/article/update-to-bybit-s-restricted-counterparty-list-following-the-eu-s-22nd-sanctions-package--artbaf0c3d7b117/
-OKX,KuCoin,frozen,nothing said,customers in the EU,2026-12-21,For customers elsewhere a transfer may be reviewed and restricted.,https://www.cryptotimes.io/2026/12/21/okx-freezes-kucoin-transfers-for-eu-customers-after-eu-sanctions-package/
-Bitget,KuCoin,"checked, can be refused",rejected,all customers,2026-12-18,"Until January 7, 2027 narrow exceptions.",https://www.bitget.com/support/articles/12560603904024
-Gate,KuCoin,not processed,not processed,all customers,2026-12-19,May differ by country.,https://www.gate.com/announcements/article/103399
-Kraken,KuCoin,may be frozen,may be rejected,customers of its EU company,2026-12-18,,https://support.kraken.com/articles/eu-transaction-ban
-Bitvavo,KuCoin,not processed,not processed,all customers,2026-12-18,KuCoin EU is included.,https://support.bitvavo.com/hc/en-us/articles/54225864134289-EU-sanctions-on-KuCoin-transactions
-Crypto.com,KuCoin,restricted,nothing said,all customers,2026-12-19,,https://stspg.io/9p60smf4dxyl
-Binance,MEXC,withheld for review,rejected,all customers,2026-11-10,,https://www.binance.com/en/support/announcement/detail/9ef6e347da924cdc90f53577ab483b1f
-KuCoin,MEXC,withheld for review,rejected,all customers,2026-11-10,,https://www.kucoin.com/announcement/en-important-notice-regarding-transfers-from-to-mexc-global-limited-and-affiliated-entities
-bitFlyer,MEXC,not processed,not processed,all customers,2026-12-07,,https://bitflyer.com/pub/20261125-announcement-mexc-deposits-withdrawals-suspension-en.pdf
-Coinbase,MEXC,not credited,rejected,all customers,2027-01-09,Held coins cannot be returned for now.,https://help.coinbase.com/en/coinbase/trading-and-funding/sending-or-receiving-cryptocurrency/mexc-transfers
-Binance.US,MEXC,not processed,not processed,US customers,2027-01-09,,https://support.binance.us/en/articles/18949731-important-transfers-involving-mexc-global-prohibited-effective-january-09-2027
+exchange,country,other_exchange,deposit_from_it,sending_to_it,customers,since,note,source
+Binance,,KuCoin,may be held for review,may be held for review,all customers,2026-12-18,"Until January 7, 2027 exceptions through its support.",https://www.binance.com/en/support/announcement/detail/bc7d0069ec434881806e3bdd7582063c
+Bybit,,KuCoin,prohibited,prohibited,all customers,2026-12-18,,https://announcements.bybit.com/en/article/update-to-bybit-s-restricted-counterparty-list-following-the-eu-s-22nd-sanctions-package--artbaf0c3d7b117/
+OKX,,KuCoin,frozen,nothing said,customers in the EU,2026-12-21,For customers elsewhere a transfer may be reviewed and restricted.,https://www.cryptotimes.io/2026/12/21/okx-freezes-kucoin-transfers-for-eu-customers-after-eu-sanctions-package/
+Bitget,,KuCoin,"checked, can be refused",rejected,all customers,2026-12-18,"Until January 7, 2027 narrow exceptions.",https://www.bitget.com/support/articles/12560603904024
+Gate,,KuCoin,not processed,not processed,all customers,2026-12-19,May differ by country.,https://www.gate.com/announcements/article/103399
+Kraken,,KuCoin,may be frozen,may be rejected,customers of its EU company,2026-12-18,,https://support.kraken.com/articles/eu-transaction-ban
+Bitvavo,,KuCoin,not processed,not processed,all customers,2026-12-18,KuCoin EU is included.,https://support.bitvavo.com/hc/en-us/articles/54225864134289-EU-sanctions-on-KuCoin-transactions
+Crypto.com,,KuCoin,restricted,nothing said,all customers,2026-12-19,,https://stspg.io/9p60smf4dxyl
+Binance,,MEXC,withheld for review,rejected,all customers,2026-11-10,,https://www.binance.com/en/support/announcement/detail/9ef6e347da924cdc90f53577ab483b1f
+KuCoin,,MEXC,withheld for review,rejected,all customers,2026-11-10,,https://www.kucoin.com/announcement/en-important-notice-regarding-transfers-from-to-mexc-global-limited-and-affiliated-entities
+Coinbase,,MEXC,not credited,rejected,all customers,2027-01-09,Held coins cannot be returned for now.,https://help.coinbase.com/en/coinbase/trading-and-funding/sending-or-receiving-cryptocurrency/mexc-transfers
+Binance.US,,MEXC,not processed,not processed,US customers,2027-01-09,,https://support.binance.us/en/articles/18949731-important-transfers-involving-mexc-global-prohibited-effective-january-09-2027
+OKJ,Japan,KuCoin,withheld for review,restricted,all customers,2026-12-23,,https://support.okj.com/hc/ja/articles/65700746843417
+Binance Japan,Japan,MEXC,withheld for review,rejected,all customers,2026-11-11,,https://www.binance.com/ja/support/announcement/detail/e272e781573e40888723502b20703825
+bitbank,Japan,MEXC,restricted,restricted,all customers,2026-11-24,Deposits from 2026-12-10.,https://bitbank.cc/blog/articles/135762783
+bitFlyer,Japan,MEXC,not processed,not processed,all customers,2026-12-07,,https://bitflyer.com/pub/20261125-announcement-mexc-deposits-withdrawals-suspension-en.pdf
+Coincheck,Japan,MEXC,withheld for review,rejected,all customers,2026-12-04,,https://corporate.coincheck.com/news/8LLyN2rX
+SBI VC Trade,Japan,MEXC,withheld for review,not processed,all customers,2026-11-06,,https://www.sbivc.co.jp/newsview/u5b7lsfoif
+Zaif,Japan,MEXC,may be frozen,not processed,all customers,2026-11-30,Deposits from 2026-12-10.,https://corp.zaif.jp/info/20261130_2
+Rakuten Wallet,Japan,MEXC,restricted,restricted,all customers,2026-12-09,,https://agito-investor.com/mexc-fincen-order-2026/
+OKJ,Japan,MEXC,withheld for review,restricted,all customers,2026-12-23,,https://support.okj.com/hc/ja/articles/65700746843417
+BitTrade,Japan,MEXC,restricted,restricted,all customers,2027-01-08,,https://support.bittrade.co.jp/hc/ja/articles/65710868893465
+Upbit,South Korea,KuCoin,not processed,not processed,all customers,2022-08-28,,https://www.upbit.com/service_center/notice?id=2895
+Bithumb,South Korea,KuCoin,not processed,not processed,all customers,2022-08-28,,https://feed.bithumb.com/notice/1643115
+Coinone,South Korea,KuCoin,not processed,not processed,all customers,2022-08-28,,https://coinone.co.kr/info/notice/1873
+Upbit,South Korea,MEXC,not processed,not processed,all customers,2022-08-28,,https://www.upbit.com/service_center/notice?id=2895
+Bithumb,South Korea,MEXC,not processed,not processed,all customers,2022-08-28,,https://feed.bithumb.com/notice/1643115
+Coinone,South Korea,MEXC,not processed,not processed,all customers,2022-08-28,,https://coinone.co.kr/info/notice/1873
